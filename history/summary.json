@@ -98,19 +98,19 @@
     "url": "https://yogataraapi.prahlad.app/api/health/",
     "icon": "https://icons.duckduckgo.com/ip3/yogataraapi.prahlad.app.ico",
     "slug": "yogatara-api",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1171,
-    "timeDay": 19774,
-    "timeWeek": 5331,
-    "timeMonth": 1906,
-    "timeYear": 1171,
+    "time": 1163,
+    "timeDay": 13347,
+    "timeWeek": 4793,
+    "timeMonth": 1864,
+    "timeYear": 1163,
     "dailyMinutesDown": {
-      "2026-12-30": 0
+      "2026-12-30": 3
     }
   },
   {
