@@ -1,7 +1,7 @@
 url: https://yogataraapi.prahlad.app/api/health/
-status: degraded
+status: up
 code: 200
-responseTime: 15217
-lastUpdated: 2027-01-02T15:56:13.916Z
+responseTime: 584
+lastUpdated: 2027-01-02T16:00:49.599Z
 startTime: 2026-10-22T09:21:53.675Z
 generator: Upptime <https://github.com/upptime/upptime>
